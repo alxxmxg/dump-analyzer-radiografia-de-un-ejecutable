@@ -44,7 +44,7 @@ GoLink.exe main.obj kernel32.dll /fo main.exe /console /entry main
 3. Subir el programa a la placa y cerrar el Monitor Serie antes de ejecutar `main.exe`.
 
 ## Declaración de IA
-"Declaro que hemos utilizado herramientas de IA para comprender la estructura interna del formato Portable Executable (PE) de Windows, estructurar las llamadas a la API de `kernel32.dll` (`CreateFileA`, `SetCommState`, `WriteFile`, `ReadFile`) en ensamblador x64, configurar los registros UART y GPIO en ensamblador inline AVR para el ATmega328P y redactar la documentación técnica. Todo el código ha sido depurado y comprendido por el equipo. Adjuntamos los prompts principales como evidencia."
+Declaro que hemos utilizado herramientas de IA para comprender la estructura interna del formato Portable Executable (PE) de Windows, estructurar las llamadas a la API de `kernel32.dll` (`CreateFileA`, `SetCommState`, `WriteFile`, `ReadFile`) en ensamblador x64, configurar los registros UART y GPIO en ensamblador inline AVR para el ATmega328P y redactar la documentación técnica. Todo el código ha sido depurado y comprendido por el equipo. Adjuntamos los prompts principales como evidencia.
 
 ## Prompts utilizados
 - **Prompt 1:** "Explica cómo navegar en ensamblador x86-64 (UASM) desde la firma MZ y el puntero e_lfanew (+0x3C) hasta la cabecera PE\0\0 para extraer AddressOfEntryPoint, TimeDateStamp, la tabla de secciones y convertir RVAs a offsets físicos."
